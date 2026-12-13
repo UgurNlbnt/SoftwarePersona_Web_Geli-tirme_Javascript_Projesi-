@@ -1,0 +1,1 @@
+# SoftwarePersona_Web_Geli-tirme_Javascript_Projesi-
