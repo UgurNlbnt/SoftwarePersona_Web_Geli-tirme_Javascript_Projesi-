@@ -2,6 +2,7 @@
   <img src="src/logo.svg" width="56" alt="" />
   <h1>Sırada</h1>
   <p>Günlük görevlerini tek ekranda planla, bitirdiklerini işaretle ve sırada ne kaldığını gör.</p>
+  <p><strong><a href="https://ugurnlbnt.github.io/SoftwarePersona_Web_Geli-tirme_Javascript_Projesi-/">Sırada’yı aç ↗</a></strong></p>
   <p><strong>React</strong> · JavaScript · Vite · CSS · LocalStorage</p>
   <p><a href="#kullanim">Kullanım</a> · <a href="#ekranlar">Ekran görüntüleri</a> · <a href="#kurulum">Kurulum</a> · <a href="#testler">Testler</a></p>
 </div>
